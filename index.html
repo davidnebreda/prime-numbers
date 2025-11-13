@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prime Number Checker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Prime Number Checker</h1>
+            <p>Enter a number to check if it's prime</p>
+        </header>
+        
+        <main>
+            <div class="input-section">
+                <input type="number" id="numberInput" placeholder="Enter a number..." min="1">
+                <button id="checkButton">Check Prime</button>
+            </div>
+            
+            <div class="result-section" id="resultSection">
+                <div class="result-display" id="resultDisplay"></div>
+                <div class="explanation" id="explanation"></div>
+            </div>
+            
+            <div class="info-section">
+                <h3>What is a Prime Number?</h3>
+                <p>A prime number is a natural number greater than 1 that has no positive divisors other than 1 and itself.</p>
+                <p>Examples: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29...</p>
+            </div>
+        </main>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
